@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Find Local Services</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+<body>
+    <div id="hero">
+        <h1>Find Local Services</h1>
+        <p><em>ELDORET</em></p>
+    </div>
+    <main>
+     <form id="form">
+        <input type="text" id="searchInput" placeholder="Search services">
+
+        <div class="location-group">
+            
+            <label for="location">Location: </label>
+            <select id="location">
+                <option value="">All locations</option>
+                <option value="Pioneer">Pioneer</option>
+                <option value="Elgon View">Elgon View</option>
+                <option value="Action">Action</option>
+            </select>
+            <button type="submit" id="btn">Search</button>
+            
+        </div>
+     </form>
+
+        <div id="results">
+            <ul id="resultsList"></ul>
+        </div>
+        `
+    </main>
+    <footer>
+        <p><em>&copy2026 | Eldoret</em></p>
+    </footer>
+    <script src="./index.js"></script>
+</body>
+</html>
